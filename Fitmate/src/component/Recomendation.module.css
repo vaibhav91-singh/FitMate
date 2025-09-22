@@ -1,0 +1,7 @@
+.Recommendation img{
+    height: 25rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: auto;
+}

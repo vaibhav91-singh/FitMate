@@ -1,0 +1,2286 @@
+[
+    {
+        "id": 1,
+        "title": "Squat",
+        "effects": "Strengthens lower body muscles; improves core stability; increases hormone release aiding muscle growth",
+        "body_parts": [
+            "quadriceps",
+            "glutes",
+            "hamstrings",
+            "core",
+            "calves",
+            "lower back"
+        ],
+        "image_ref": "image0",
+        "explanation": "A squat is a compound strength exercise where you lower your hips from a standing position and then stand back up. It works many lower-body muscles and also engages the core and back stabilizers. :contentReference[oaicite:1]{index=1}"
+    },
+    {
+        "id": 2,
+        "title": "Push-Up",
+        "effects": "Builds upper body pushing strength; improves chest, shoulder, tricep endurance; stabilizes core",
+        "body_parts": [
+            "chest",
+            "triceps",
+            "shoulders",
+            "core",
+            "upper back"
+        ],
+        "image_ref": "image1",
+        "explanation": "Push-ups use bodyweight to push the body away from the ground, engaging chest, shoulders, triceps, and core. Good for endurance and strength. :contentReference[oaicite:2]{index=2}"
+    },
+    {
+        "id": 3,
+        "title": "Lunge",
+        "effects": "Enhances balance; unilateral lower body strength; improves hip flexibility",
+        "body_parts": [
+            "quadriceps",
+            "hamstrings",
+            "glutes",
+            "hips",
+            "core"
+        ],
+        "image_ref": "image1",
+        "explanation": "Lunges are performed by stepping forward (or backward) and lowering the body, working one leg at a time, which improves balance and strength. :contentReference[oaicite:3]{index=3}"
+    },
+    {
+        "id": 4,
+        "title": "Running",
+        "effects": "Improves cardiovascular fitness; strengthens bones; burns calories; enhances mood",
+        "body_parts": [
+            "heart",
+            "lungs",
+            "legs",
+            "core"
+        ],
+        "image_ref": "image2",
+        "explanation": "Running is aerobic exercise where continuous movement of large muscle groups elevates heart rate and improves endurance and health of the cardiovascular system. :contentReference[oaicite:4]{index=4}"
+    },
+    {
+        "id": 5,
+        "title": "Side Plank",
+        "effects": "Builds core strength especially obliques; helps stabilise spine; reduces lower back pain",
+        "body_parts": [
+            "obliques",
+            "core",
+            "glutes",
+            "hips"
+        ],
+        "image_ref": "image3",
+        "explanation": "Side planks are an isometric core exercise where you support your body on one elbow and the side of one foot, lifting hips off the ground, engaging the side core muscles. :contentReference[oaicite:5]{index=5}"
+    },
+    {
+        "id": 6,
+        "title": "Standard Plank",
+        "effects": "Strengthens core and stabilizing muscles; improves posture and spinal alignment",
+        "body_parts": [
+            "core (abs, transverse abdominis)",
+            "lower back",
+            "shoulders",
+            "glutes"
+        ],
+        "image_ref": "image3",
+        "explanation": "A plank involves holding the body straight (face down) on elbows or hands, engaging core and stabilizer muscles throughout the body. :contentReference[oaicite:6]{index=6}"
+    },
+    {
+        "id": 7,
+        "title": "Glute Bridge",
+        "effects": "Targets posterior chain; improves hip extension; supports lower back health",
+        "body_parts": [
+            "glutes",
+            "hamstrings",
+            "lower back",
+            "core"
+        ],
+        "image_ref": "image2",
+        "explanation": "Lying on the back with knees bent, feet flat, you lift hips upward, engaging glutes and hamstrings while stabilizing through the core. :contentReference[oaicite:7]{index=7}"
+    },
+    {
+        "id": 8,
+        "title": "Overhead Dumbbell Press",
+        "effects": "Strengthens shoulder muscles; improves overhead strength; enhances upper back stability",
+        "body_parts": [
+            "deltoids (shoulders)",
+            "triceps",
+            "upper chest",
+            "upper back",
+            "core"
+        ],
+        "image_ref": "image1",
+        "explanation": "Standing or seated, you press dumbbells from shoulder height upward, fully extending arms overhead; shoulder muscles, triceps and core get engaged. :contentReference[oaicite:8]{index=8}"
+    },
+    {
+        "id": 9,
+        "title": "Dumbbell Row",
+        "effects": "Builds pulling strength; improves back muscle hypertrophy; supports posture",
+        "body_parts": [
+            "latissimus dorsi",
+            "rhomboids",
+            "trapezius",
+            "biceps",
+            "core"
+        ],
+        "image_ref": "image2",
+        "explanation": "With a dumbbell in one hand, hinge forward at hips, pull dumbbell toward ribcage, working back and arm muscles. :contentReference[oaicite:9]{index=9}"
+    },
+    {
+        "id": 10,
+        "title": "Kettlebell Swing",
+        "effects": "Power generation; cardiovascular boost; posterior chain strength; explosiveness",
+        "body_parts": [
+            "glutes",
+            "hamstrings",
+            "lower back",
+            "core",
+            "shoulders",
+            "hips"
+        ],
+        "image_ref": "image2",
+        "explanation": "Using momentum and hip hinge, swinging a kettlebell from between legs to shoulder height; works multiple muscles and provides cardio benefits. :contentReference[oaicite:10]{index=10}"
+    },
+    {
+        "id": 11,
+        "title": "Bridge (Gymnastics Backbend)",
+        "effects": "Improves spinal flexibility; strengthens lower back; enhances shoulder mobility",
+        "body_parts": [
+            "spine (erector spinae)",
+            "glutes",
+            "shoulders",
+            "hips"
+        ],
+        "image_ref": "image3",
+        "explanation": "The bridge is a backbend exercise in which the body is supported by hands and feet, arching the spine backwards; builds spinal strength and flexibility. :contentReference[oaicite:11]{index=11}"
+    },
+    {
+        "id": 12,
+        "title": "Inverted Row",
+        "effects": "Upper back pulling strength; improves shoulder girdle stability; safer for lower back than heavy rowing",
+        "body_parts": [
+            "latissimus dorsi",
+            "trapezius",
+            "biceps",
+            "forearms",
+            "core"
+        ],
+        "image_ref": "image1",
+        "explanation": "You hang under a bar, pull chest toward it while keeping the body straight; works back and arm muscles. :contentReference[oaicite:12]{index=12}"
+    },
+    {
+        "id": 13,
+        "title": "Burpee",
+        "effects": "Full body conditioning; cardiovascular fitness; fat burning; strength and agility",
+        "body_parts": [
+            "legs",
+            "chest",
+            "arms",
+            "core",
+            "shoulders"
+        ],
+        "image_ref": "image1",
+        "explanation": "Burpees combine squat, plank, push-up, and jump in one fluid motion; it challenges many muscles and raises heart rate. :contentReference[oaicite:13]{index=13}"
+    },
+    {
+        "id": 14,
+        "title": "Walking",
+        "effects": "Low-impact cardiovascular health; improves endurance; aids recovery; supports joint health",
+        "body_parts": [
+            "legs",
+            "heart",
+            "lungs",
+            "hips"
+        ],
+        "image_ref": "image0",
+        "explanation": "Walking is simple but effective aerobic exercise; sustained walking improves heart, lung, leg strength, and supports metabolic health. :contentReference[oaicite:14]{index=14}"
+    },
+    {
+        "id": 15,
+        "title": "Sprint / Interval Running",
+        "effects": "Improves anaerobic capacity; increases metabolic rate; burns fat; improves speed and power",
+        "body_parts": [
+            "legs",
+            "lungs",
+            "heart",
+            "core"
+        ],
+        "image_ref": "image2",
+        "explanation": "Alternating periods of high-speed running (sprint) and rest or low intensity running; trains cardiovascular and muscular systems for both power and endurance. :contentReference[oaicite:15]{index=15}"
+    },
+    {
+        "id": 16,
+        "title": "Side Lunges",
+        "effects": "Improves lateral movement strength; targets inner and outer thighs; enhances hip mobility",
+        "body_parts": [
+            "glutes",
+            "hamstrings",
+            "adductors",
+            "abductors",
+            "hips",
+            "core"
+        ],
+        "image_ref": "image2",
+        "explanation": "Stepping sideways into a wide stance, bending one knee while keeping the other leg straight, then returning; works side-leg muscles and improves balance. (Generalised from lunge and squat info.)"
+    },
+    {
+        "id": 17,
+        "title": "Mountain Climbers",
+        "effects": "Core stabilization; cardiovascular endurance; hip flexor strength",
+        "body_parts": [
+            "core",
+            "hips",
+            "shoulders",
+            "legs"
+        ],
+        "image_ref": "image3",
+        "explanation": "Starting in plank, alternating bringing knees toward chest rapidly; works core, hip flexors and shoulders with cardio benefit."
+    },
+    {
+        "id": 18,
+        "title": "Deadlift",
+        "effects": "Develops posterior chain strength; improves grip strength; supports posture; burns calories",
+        "body_parts": [
+            "hamstrings",
+            "glutes",
+            "lower back",
+            "traps",
+            "forearms",
+            "core"
+        ],
+        "image_ref": "image0",
+        "explanation": "Lift a weight from the ground by hinging at hips and keeping back straight, standing upright, then lowering. Engages many muscles especially in the back side of the body."
+    },
+    {
+        "id": 19,
+        "title": "Pull-Up / Chin-Up",
+        "effects": "Upper body pulling strength; builds back, arms; helps in grip and shoulder stability",
+        "body_parts": [
+            "latissimus dorsi",
+            "biceps",
+            "forearms",
+            "shoulders",
+            "core"
+        ],
+        "image_ref": "image1",
+        "explanation": "Using a bar overhead, pull your body up until chin is over bar (or palms facing you for chin-up); works back, arms and stabilizer muscles."
+    },
+    {
+        "id": 20,
+        "title": "Yoga Sun Salutation (Surya Namaskar)",
+        "effects": "Improves flexibility, balance, muscular endurance; promotes mind-body connection; enhances circulation",
+        "body_parts": [
+            "shoulders",
+            "arms",
+            "core",
+            "legs",
+            "spine"
+        ],
+        "image_ref": "image3",
+        "explanation": "A flow sequence of yoga poses linking movements and breath; stretches and strengthens many muscles while promoting flexibility and balance."
+    },
+    {
+        "id": 21,
+        "title": "Jumping Jacks",
+        "effects": "Boosts cardiovascular endurance; warms up full body; improves coordination",
+        "body_parts": [
+            "legs",
+            "arms",
+            "core",
+            "heart",
+            "lungs"
+        ],
+        "image_ref": "image0",
+        "explanation": "Jumping while spreading arms and legs out to the sides and then returning; effective for warm-ups and raising heart rate."
+    },
+    {
+        "id": 22,
+        "title": "Bench Press",
+        "effects": "Develops pushing strength; builds chest, shoulders, and triceps",
+        "body_parts": [
+            "chest",
+            "triceps",
+            "shoulders",
+            "core"
+        ],
+        "image_ref": "image1",
+        "explanation": "Lying on a bench, pressing a barbell upward; one of the main compound lifts for upper body strength."
+    },
+    {
+        "id": 23,
+        "title": "Bicep Curl",
+        "effects": "Isolates bicep muscles; improves arm definition; enhances pulling strength",
+        "body_parts": [
+            "biceps",
+            "forearms"
+        ],
+        "image_ref": "image2",
+        "explanation": "Curling a dumbbell or barbell upward by bending the elbow; targets the front of the upper arm."
+    },
+    {
+        "id": 24,
+        "title": "Tricep Dips",
+        "effects": "Strengthens triceps; improves pushing movements; engages shoulders and chest",
+        "body_parts": [
+            "triceps",
+            "shoulders",
+            "chest"
+        ],
+        "image_ref": "image3",
+        "explanation": "Using parallel bars or a bench, lowering the body by bending elbows and pressing back up; isolates triceps and shoulders."
+    },
+    {
+        "id": 25,
+        "title": "Russian Twist",
+        "effects": "Strengthens obliques; improves rotational core power; enhances balance",
+        "body_parts": [
+            "obliques",
+            "core",
+            "hips"
+        ],
+        "image_ref": "image0",
+        "explanation": "Sitting with feet off the ground, twisting torso side to side; targets oblique muscles."
+    },
+    {
+        "id": 26,
+        "title": "High Knees",
+        "effects": "Cardio conditioning; strengthens hip flexors; improves agility",
+        "body_parts": [
+            "legs",
+            "hips",
+            "core",
+            "heart",
+            "lungs"
+        ],
+        "image_ref": "image1",
+        "explanation": "Jogging in place while lifting knees high toward chest; boosts cardiovascular endurance and speed."
+    },
+    {
+        "id": 27,
+        "title": "Calf Raise",
+        "effects": "Strengthens calves; improves ankle stability; supports running and jumping",
+        "body_parts": [
+            "calves",
+            "ankles"
+        ],
+        "image_ref": "image2",
+        "explanation": "Rising up onto toes and lowering back down repeatedly; isolates calf muscles."
+    },
+    {
+        "id": 28,
+        "title": "Step-Ups",
+        "effects": "Develops leg strength; improves balance; functional movement training",
+        "body_parts": [
+            "quadriceps",
+            "hamstrings",
+            "glutes",
+            "hips"
+        ],
+        "image_ref": "image3",
+        "explanation": "Stepping onto a raised surface like a bench and then stepping back down; strengthens legs and balance."
+    },
+    {
+        "id": 29,
+        "title": "Side Leg Raises",
+        "effects": "Strengthens hip abductors; improves lateral stability; enhances core control",
+        "body_parts": [
+            "hip abductors",
+            "glutes",
+            "obliques"
+        ],
+        "image_ref": "image0",
+        "explanation": "Lying on one side and lifting the top leg upward; targets outer thighs and hips."
+    },
+    {
+        "id": 30,
+        "title": "Plank Shoulder Tap",
+        "effects": "Improves core stability; builds shoulder endurance; enhances balance",
+        "body_parts": [
+            "core",
+            "shoulders",
+            "chest",
+            "hips"
+        ],
+        "image_ref": "image1",
+        "explanation": "From a plank position, alternating tapping opposite shoulders with each hand; works stabilizers and core."
+    },
+    {
+        "id": 31,
+        "title": "Bicycle Crunch",
+        "effects": "Targets abs and obliques; improves core strength; enhances coordination",
+        "body_parts": [
+            "abs",
+            "obliques",
+            "hips"
+        ],
+        "image_ref": "image2",
+        "explanation": "Lying on back, pedaling legs in the air while bringing opposite elbow toward opposite knee; core rotation exercise."
+    },
+    {
+        "id": 32,
+        "title": "Leg Press (Machine)",
+        "effects": "Builds lower body strength; controlled movement reduces injury risk",
+        "body_parts": [
+            "quadriceps",
+            "hamstrings",
+            "glutes",
+            "calves"
+        ],
+        "image_ref": "image3",
+        "explanation": "Using a machine to push weight away with feet; isolates lower body muscles."
+    },
+    {
+        "id": 33,
+        "title": "Box Jumps",
+        "effects": "Improves explosive power; strengthens legs; develops coordination",
+        "body_parts": [
+            "quadriceps",
+            "glutes",
+            "hamstrings",
+            "calves"
+        ],
+        "image_ref": "image0",
+        "explanation": "Jumping explosively onto a box or platform and stepping down; plyometric movement for power."
+    },
+    {
+        "title": "Farmer’s Carry",
+        "effects": "Builds grip strength; engages core; develops total body endurance",
+        "body_parts": [
+            "forearms",
+            "grip",
+            "shoulders",
+            "core",
+            "legs"
+        ],
+        "image_ref": "image1",
+        "explanation": "Walking while holding heavy weights at your sides; works grip, posture, and stabilizers."
+    },
+    {
+        "id": 35,
+        "title": "Medicine Ball Slam",
+        "effects": "Develops explosive core power; increases conditioning; stress relief",
+        "body_parts": [
+            "core",
+            "shoulders",
+            "arms",
+            "legs"
+        ],
+        "image_ref": "image2",
+        "explanation": "Lifting a medicine ball overhead and slamming it down forcefully; dynamic full-body exercise."
+    },
+    {
+        "id": 36,
+        "title": "Reverse Crunch",
+        "effects": "Targets lower abs; strengthens hip flexors; improves spinal control",
+        "body_parts": [
+            "lower abs",
+            "hips",
+            "core"
+        ],
+        "image_ref": "image3",
+        "explanation": "Lying on back, curling hips upward and legs toward chest; emphasizes lower abdominal muscles."
+    },
+    {
+        "title": "Jump Rope",
+        "effects": "Excellent cardio workout; improves coordination and agility; burns calories",
+        "body_parts": [
+            "legs",
+            "calves",
+            "arms",
+            "heart",
+            "lungs"
+        ],
+        "image_ref": "image0",
+        "explanation": "Swinging a rope over and under the body while jumping; great aerobic and coordination exercise."
+    },
+    {
+        "id": 38,
+        "title": "Wall Sit",
+        "effects": "Builds endurance in legs; strengthens thighs; improves mental toughness",
+        "body_parts": [
+            "quadriceps",
+            "glutes",
+            "hamstrings"
+        ],
+        "image_ref": "image1",
+        "explanation": "Holding a sitting position against a wall with knees bent 90 degrees; static strength exercise."
+    },
+    {
+        "title": "Good Morning",
+        "effects": "Strengthens hamstrings and lower back; improves hip hinge mechanics",
+        "body_parts": [
+            "hamstrings",
+            "glutes",
+            "lower back",
+            "core"
+        ],
+        "image_ref": "image2",
+        "explanation": "Hinging at hips while keeping back straight, often with a barbell on shoulders; posterior chain focus."
+    },
+    {
+        "id": 40,
+        "title": "Bird Dog",
+        "effects": "Improves spinal stability; strengthens core; enhances balance",
+        "body_parts": [
+            "core",
+            "lower back",
+            "glutes",
+            "shoulders"
+        ],
+        "image_ref": "image3",
+        "explanation": "On hands and knees, extending opposite arm and leg outward while keeping spine stable; enhances balance and control."
+    },
+    {
+        "id": 41,
+        "title": "Hollow Hold",
+        "effects": "Improves core strength; builds stability for gymnastics and calisthenics",
+        "body_parts": [
+            "abs",
+            "lower back",
+            "hips"
+        ],
+        "image_ref": "image0",
+        "explanation": "Lying flat, lifting legs and shoulders off the floor, keeping lower back pressed down; strengthens the deep core."
+    },
+    {
+        "title": "Side Shuffle",
+        "effects": "Increases agility; strengthens legs and hips; improves coordination",
+        "body_parts": [
+            "glutes",
+            "quadriceps",
+            "hamstrings",
+            "hips"
+        ],
+        "image_ref": "image1",
+        "explanation": "Shuffling laterally in a crouched stance; great for speed and sports conditioning."
+    },
+    {
+        "id": 43,
+        "title": "Hip Thrust",
+        "effects": "Targets glutes; improves hip extension; strengthens posterior chain",
+        "body_parts": [
+            "glutes",
+            "hamstrings",
+            "lower back"
+        ],
+        "image_ref": "image2",
+        "explanation": "With shoulders on a bench and weight on hips, driving hips upward; isolates glute muscles."
+    },
+    {
+        "title": "Pike Push-Up",
+        "effects": "Strengthens shoulders; improves overhead pressing ability",
+        "body_parts": [
+            "shoulders",
+            "triceps",
+            "chest",
+            "core"
+        ],
+        "image_ref": "image3",
+        "explanation": "Push-up performed in an inverted V (pike) position; emphasizes shoulder strength."
+    },
+    {
+        "id": 45,
+        "title": "Glute Kickback",
+        "effects": "Isolates glutes; improves hip extension; tones posterior chain",
+        "body_parts": [
+            "glutes",
+            "hamstrings",
+            "hips"
+        ],
+        "image_ref": "image0",
+        "explanation": "From all fours, extending one leg backward and upward; activates glute muscles."
+    },
+    {
+        "title": "Incline Push-Up",
+        "effects": "Builds chest and triceps with less load; beginner-friendly",
+        "body_parts": [
+            "chest",
+            "triceps",
+            "shoulders"
+        ],
+        "image_ref": "image1",
+        "explanation": "Push-ups performed with hands on a bench or wall; reduces difficulty."
+    },
+    {
+        "id": 47,
+        "title": "Decline Push-Up",
+        "effects": "Targets upper chest; increases shoulder engagement",
+        "body_parts": [
+            "upper chest",
+            "triceps",
+            "shoulders"
+        ],
+        "image_ref": "image2",
+        "explanation": "Push-ups with feet elevated on a bench; more intense than standard push-ups."
+    },
+    {
+        "title": "Pistol Squat",
+        "effects": "Enhances balance; unilateral leg strength; hip mobility",
+        "body_parts": [
+            "quadriceps",
+            "hamstrings",
+            "glutes",
+            "core"
+        ],
+        "image_ref": "image3",
+        "explanation": "Single-leg squat with other leg extended forward; advanced bodyweight leg exercise."
+    },
+    {
+        "id": 49,
+        "title": "Turkish Get-Up",
+        "effects": "Full-body stability; shoulder strength; core engagement",
+        "body_parts": [
+            "shoulders",
+            "core",
+            "hips",
+            "legs"
+        ],
+        "image_ref": "image0",
+        "explanation": "Complex movement rising from floor to standing while holding weight overhead."
+    },
+    {
+        "title": "Bear Crawl",
+        "effects": "Builds core endurance; strengthens shoulders and hips",
+        "body_parts": [
+            "core",
+            "shoulders",
+            "hips",
+            "legs"
+        ],
+        "image_ref": "image1",
+        "explanation": "Crawling on hands and feet while keeping knees low; full-body conditioning."
+    },
+    {
+        "id": 51,
+        "title": "Overhead Squat",
+        "effects": "Improves mobility and stability; strengthens entire body; enhances posture",
+        "body_parts": [
+            "shoulders",
+            "core",
+            "quadriceps",
+            "glutes",
+            "hamstrings"
+        ],
+        "image_ref": "image0",
+        "explanation": "A squat performed while holding a barbell overhead; develops mobility and coordination."
+    },
+    {
+        "title": "Handstand Hold",
+        "effects": "Builds shoulder strength; improves balance; engages core",
+        "body_parts": [
+            "shoulders",
+            "triceps",
+            "core",
+            "wrists"
+        ],
+        "image_ref": "image1",
+        "explanation": "Balancing upside down on hands; strengthens shoulders, arms, and stabilizers."
+    },
+    {
+        "id": 53,
+        "title": "Handstand Push-Up",
+        "effects": "Advanced shoulder strength; vertical pressing power; balance",
+        "body_parts": [
+            "shoulders",
+            "triceps",
+            "upper chest",
+            "core"
+        ],
+        "image_ref": "image2",
+        "explanation": "Push-ups performed while inverted in a handstand; advanced bodyweight strength exercise."
+    },
+    {
+        "title": "Front Squat",
+        "effects": "Emphasizes quads; improves core stability; strengthens posture",
+        "body_parts": [
+            "quadriceps",
+            "glutes",
+            "core",
+            "upper back"
+        ],
+        "image_ref": "image3",
+        "explanation": "Squat with barbell held in front rack position; engages core and quads more than back squat."
+    },
+    {
+        "id": 55,
+        "title": "Sumo Deadlift",
+        "effects": "Targets inner thighs; reduces stress on lower back; builds posterior chain",
+        "body_parts": [
+            "hamstrings",
+            "glutes",
+            "adductors",
+            "lower back"
+        ],
+        "image_ref": "image0",
+        "explanation": "Deadlift variation with wide stance; emphasizes hips and adductors."
+    },
+    {
+        "title": "Romanian Deadlift",
+        "effects": "Hamstring and glute strength; improves hip hinge mechanics",
+        "body_parts": [
+            "hamstrings",
+            "glutes",
+            "lower back"
+        ],
+        "image_ref": "image1",
+        "explanation": "Deadlift variation keeping legs nearly straight; isolates hamstrings and glutes."
+    },
+    {
+        "id": 57,
+        "title": "Bulgarian Split Squat",
+        "effects": "Unilateral strength; hip mobility; balance training",
+        "body_parts": [
+            "quadriceps",
+            "hamstrings",
+            "glutes",
+            "core"
+        ],
+        "image_ref": "image2",
+        "explanation": "Lunge variation with back foot elevated; increases load on front leg."
+    },
+    {
+        "title": "Cable Row",
+        "effects": "Back hypertrophy; improves posture; builds pulling strength",
+        "body_parts": [
+            "lats",
+            "rhomboids",
+            "traps",
+            "biceps"
+        ],
+        "image_ref": "image3",
+        "explanation": "Pulling a cable handle toward torso while seated; isolates back muscles."
+    },
+    {
+        "id": 59,
+        "title": "Arnold Press",
+        "effects": "Shoulder development; enhances mobility; engages chest",
+        "body_parts": [
+            "deltoids",
+            "triceps",
+            "chest"
+        ],
+        "image_ref": "image0",
+        "explanation": "Dumbbell shoulder press variation where palms rotate during lift."
+    },
+    {
+        "title": "Z Press",
+        "effects": "Improves core stability; builds shoulder pressing power",
+        "body_parts": [
+            "shoulders",
+            "triceps",
+            "core"
+        ],
+        "image_ref": "image1",
+        "explanation": "Overhead press performed seated on floor with legs extended; core engagement is critical."
+    },
+    {
+        "id": 61,
+        "title": "Chest Fly",
+        "effects": "Isolates chest; improves range of motion; enhances chest definition",
+        "body_parts": [
+            "chest",
+            "shoulders"
+        ],
+        "image_ref": "image2",
+        "explanation": "Performed with dumbbells or cables, bringing arms together in an arc motion; chest isolation exercise."
+    },
+    {
+        "title": "Lat Pulldown",
+        "effects": "Strengthens back; improves pull-up performance; builds lats",
+        "body_parts": [
+            "latissimus dorsi",
+            "biceps",
+            "shoulders"
+        ],
+        "image_ref": "image3",
+        "explanation": "Pulling a bar down toward chest while seated; machine-based back exercise."
+    },
+    {
+        "id": 63,
+        "title": "Face Pull",
+        "effects": "Improves posture; strengthens rear delts; prevents shoulder injury",
+        "body_parts": [
+            "rear deltoids",
+            "traps",
+            "rhomboids"
+        ],
+        "image_ref": "image0",
+        "explanation": "Pulling rope attachment toward face; focuses on rear shoulders and upper back."
+    },
+    {
+        "title": "Hammer Curl",
+        "effects": "Strengthens biceps and forearms; improves grip strength",
+        "body_parts": [
+            "biceps",
+            "brachialis",
+            "forearms"
+        ],
+        "image_ref": "image1",
+        "explanation": "Dumbbell curl with neutral grip; emphasizes brachialis muscle."
+    },
+    {
+        "id": 65,
+        "title": "Overhead Tricep Extension",
+        "effects": "Isolates triceps; improves arm definition; supports pressing strength",
+        "body_parts": [
+            "triceps"
+        ],
+        "image_ref": "image2",
+        "explanation": "Pressing dumbbell or cable overhead and extending arms; isolates triceps."
+    },
+    {
+        "title": "Skull Crusher",
+        "effects": "Triceps hypertrophy; supports pressing strength; isolates arms",
+        "body_parts": [
+            "triceps"
+        ],
+        "image_ref": "image3",
+        "explanation": "Lying down, lowering barbell or dumbbells toward forehead and pressing back up."
+    },
+    {
+        "id": 67,
+        "title": "Leg Curl (Machine)",
+        "effects": "Isolates hamstrings; builds posterior thigh strength",
+        "body_parts": [
+            "hamstrings"
+        ],
+        "image_ref": "image0",
+        "explanation": "Using machine to curl legs toward glutes; isolates hamstring muscles."
+    },
+    {
+        "title": "Leg Extension (Machine)",
+        "effects": "Isolates quadriceps; builds thigh definition",
+        "body_parts": [
+            "quadriceps"
+        ],
+        "image_ref": "image1",
+        "explanation": "Extending legs upward against machine resistance; quad isolation exercise."
+    },
+    {
+        "id": 69,
+        "title": "Donkey Kicks",
+        "effects": "Glute isolation; hip strengthening; improves mobility",
+        "body_parts": [
+            "glutes",
+            "hips"
+        ],
+        "image_ref": "image2",
+        "explanation": "From all fours, kicking one leg back and up; isolates glute muscles."
+    },
+    {
+        "title": "Clamshells",
+        "effects": "Strengthens hip abductors; improves lateral stability",
+        "body_parts": [
+            "gluteus medius",
+            "hip abductors"
+        ],
+        "image_ref": "image3",
+        "explanation": "Lying on side with knees bent, opening top knee like a clamshell; activates hip stabilizers."
+    },
+
+{
+    "id": 71,
+    "title": "Windshield Wipers",
+    "effects": "Improves core rotation; strengthens obliques; enhances spinal mobility",
+    "body_parts": [
+        "obliques",
+        "abs",
+        "hips"
+    ],
+    "image_ref": "image0",
+    "explanation": "Lying on back with legs raised, moving them side to side like windshield wipers."
+},
+{
+    "title": "Side Plank with Leg Lift",
+    "effects": "Builds core and hip strength; improves balance; targets obliques",
+    "body_parts": [
+        "obliques",
+        "glutes",
+        "hips",
+        "core"
+    ],
+    "image_ref": "image1",
+    "explanation": "Holding a side plank while lifting the top leg upward; combines stability with hip strengthening."
+},
+{
+    "id": 73,
+    "title": "Lateral Band Walk",
+    "effects": "Strengthens glute medius; improves hip stability; enhances athletic performance",
+    "body_parts": [
+        "glutes",
+        "hips",
+        "thighs"
+    ],
+    "image_ref": "image2",
+    "explanation": "Walking sideways with a resistance band around legs; great for hip activation."
+},
+{
+    "title": "Overhead Carry",
+    "effects": "Builds shoulder stability; strengthens core; improves posture",
+    "body_parts": [
+        "shoulders",
+        "core",
+        "arms"
+    ],
+    "image_ref": "image3",
+    "explanation": "Walking while holding weights overhead; challenges balance and shoulder endurance."
+},
+{
+    "id": 75,
+    "title": "Sled Push",
+    "effects": "Full-body power; improves acceleration; strengthens legs",
+    "body_parts": [
+        "quadriceps",
+        "hamstrings",
+        "glutes",
+        "calves",
+        "core"
+    ],
+    "image_ref": "image0",
+    "explanation": "Pushing a weighted sled across the ground; develops explosive leg power."
+},
+{
+    "title": "Sled Pull",
+    "effects": "Builds pulling power; improves grip and back strength",
+    "body_parts": [
+        "legs",
+        "back",
+        "arms",
+        "core"
+    ],
+    "image_ref": "image1",
+    "explanation": "Pulling a weighted sled using arms or harness; strengthens posterior chain and grip."
+},
+{
+    "id": 77,
+    "title": "Battle Ropes",
+    "effects": "Cardio conditioning; builds arm and shoulder endurance; burns fat",
+    "body_parts": [
+        "arms",
+        "shoulders",
+        "core",
+        "legs"
+    ],
+    "image_ref": "image2",
+    "explanation": "Whipping, slamming, or moving heavy ropes in waves; great for conditioning."
+},
+{
+    "title": "Boxing Punches (Shadowboxing)",
+    "effects": "Cardio training; improves coordination; tones upper body",
+    "body_parts": [
+        "shoulders",
+        "arms",
+        "chest",
+        "core"
+    ],
+    "image_ref": "image3",
+    "explanation": "Throwing punches in the air with intensity; develops speed, endurance, and mobility."
+},
+{
+    "id": 79,
+    "title": "Kickboxing Kicks",
+    "effects": "Improves leg strength; enhances flexibility; builds core stability",
+    "body_parts": [
+        "legs",
+        "hips",
+        "core"
+    ],
+    "image_ref": "image0",
+    "explanation": "Performing martial arts-style kicks; combines power and cardio."
+},
+{
+    "title": "Rowing Machine",
+    "effects": "Full-body cardio; builds endurance; strengthens back and legs",
+    "body_parts": [
+        "legs",
+        "back",
+        "arms",
+        "core",
+        "heart"
+    ],
+    "image_ref": "image1",
+    "explanation": "Simulated rowing motion on a machine; engages nearly every major muscle group."
+},
+{
+    "id": 81,
+    "title": "Assault Bike (Air Bike)",
+    "effects": "High-intensity cardio; burns calories; builds leg and arm endurance",
+    "body_parts": [
+        "legs",
+        "arms",
+        "core",
+        "lungs"
+    ],
+    "image_ref": "image2",
+    "explanation": "Stationary bike with moving arms; combines upper and lower body effort."
+},
+{
+    "title": "Swimming",
+    "effects": "Low-impact cardio; builds endurance; tones full body",
+    "body_parts": [
+        "arms",
+        "legs",
+        "core",
+        "lungs",
+        "heart"
+    ],
+    "image_ref": "image3",
+    "explanation": "Propelling through water using strokes; works all muscle groups while being joint-friendly."
+},
+{
+    "id": 83,
+    "title": "Cycling",
+    "effects": "Strengthens legs; improves cardiovascular health; low-impact exercise",
+    "body_parts": [
+        "quadriceps",
+        "hamstrings",
+        "glutes",
+        "calves"
+    ],
+    "image_ref": "image0",
+    "explanation": "Riding a bike indoors or outdoors; builds lower-body endurance."
+},
+{
+    "title": "Rowing Burpee",
+    "effects": "Combines cardio and strength; boosts explosiveness",
+    "body_parts": [
+        "legs",
+        "chest",
+        "arms",
+        "core"
+    ],
+    "image_ref": "image1",
+    "explanation": "Variation of burpee using a rowing motion; adds pulling strength to cardio."
+},
+{
+    "id": 85,
+    "title": "Spiderman Push-Up",
+    "effects": "Strengthens chest and triceps; adds hip mobility; works obliques",
+    "body_parts": [
+        "chest",
+        "triceps",
+        "obliques",
+        "hips"
+    ],
+    "image_ref": "image2",
+    "explanation": "Push-up variation bringing knee toward elbow during descent; combines core and mobility."
+},
+{
+    "title": "Incline Bench Press",
+    "effects": "Targets upper chest; improves pushing strength",
+    "body_parts": [
+        "upper chest",
+        "shoulders",
+        "triceps"
+    ],
+    "image_ref": "image3",
+    "explanation": "Bench press performed on an incline bench; emphasizes upper chest muscles."
+},
+{
+    "id": 87,
+    "title": "Decline Bench Press",
+    "effects": "Targets lower chest; builds pushing strength",
+    "body_parts": [
+        "lower chest",
+        "shoulders",
+        "triceps"
+    ],
+    "image_ref": "image0",
+    "explanation": "Bench press on a decline bench; places more stress on lower chest."
+},
+{
+    "title": "Dumbbell Pullover",
+    "effects": "Works chest and back simultaneously; improves rib cage expansion",
+    "body_parts": [
+        "chest",
+        "lats",
+        "core"
+    ],
+    "image_ref": "image1",
+    "explanation": "Lying on bench, lowering dumbbell behind head and bringing it back; chest and lat exercise."
+},
+{
+    "id": 89,
+    "title": "Cable Crossover",
+    "effects": "Isolates chest; enhances definition; stretches pectorals",
+    "body_parts": [
+        "chest",
+        "shoulders"
+    ],
+    "image_ref": "image2",
+    "explanation": "Pulling two cables together in front of body; chest isolation exercise."
+},
+{
+    "title": "Chest Dips",
+    "effects": "Develops lower chest; strengthens triceps and shoulders",
+    "body_parts": [
+        "chest",
+        "triceps",
+        "shoulders"
+    ],
+    "image_ref": "image3",
+    "explanation": "Dips performed leaning forward to emphasize chest muscles."
+},
+
+
+{
+    "title": "Farmer’s Walk Overhead",
+    "effects": "Improves overhead stability; strengthens shoulders and grip",
+    "body_parts": [
+        "shoulders",
+        "arms",
+        "core"
+    ],
+    "image_ref": "image0",
+    "explanation": "Walking while carrying weights overhead; challenges balance and stability."
+},
+{
+    "title": "Renegade Row",
+    "effects": "Combines push-up and row; strengthens back and core",
+    "body_parts": [
+        "lats",
+        "triceps",
+        "core",
+        "shoulders"
+    ],
+    "image_ref": "image1",
+    "explanation": "Rowing dumbbells alternately from a plank position; works core and back."
+},
+{
+    "id": 93,
+    "title": "Overhead Medicine Ball Throw",
+    "effects": "Explosive power; improves coordination; builds strength",
+    "body_parts": [
+        "shoulders",
+        "core",
+        "legs"
+    ],
+    "image_ref": "image2",
+    "explanation": "Throwing a medicine ball overhead against wall or floor; develops power."
+},
+{
+    "title": "Kettlebell Clean and Press",
+    "effects": "Full-body strength; explosive coordination; cardiovascular conditioning",
+    "body_parts": [
+        "shoulders",
+        "glutes",
+        "hamstrings",
+        "core"
+    ],
+    "image_ref": "image3",
+    "explanation": "Swinging kettlebell into rack position then pressing overhead."
+},
+{
+    "id": 95,
+    "title": "Kettlebell Snatch",
+    "effects": "Builds power; improves coordination; strengthens posterior chain",
+    "body_parts": [
+        "glutes",
+        "hamstrings",
+        "shoulders",
+        "core"
+    ],
+    "image_ref": "image0",
+    "explanation": "Swinging kettlebell from ground to overhead in one motion."
+},
+{
+    "title": "Kettlebell Goblet Squat",
+    "effects": "Leg strength; improved posture; core activation",
+    "body_parts": [
+        "quadriceps",
+        "glutes",
+        "hamstrings",
+        "core"
+    ],
+    "image_ref": "image1",
+    "explanation": "Squat performed while holding kettlebell at chest level."
+},
+{
+    "id": 97,
+    "title": "Single-Arm Kettlebell Swing",
+    "effects": "Power generation; asymmetrical load challenges core",
+    "body_parts": [
+        "glutes",
+        "hamstrings",
+        "core",
+        "shoulders"
+    ],
+    "image_ref": "image2",
+    "explanation": "Swinging kettlebell with one hand; increases stability and grip strength."
+},
+{
+    "title": "Landmine Press",
+    "effects": "Shoulder strength; safer pressing variation; core engagement",
+    "body_parts": [
+        "shoulders",
+        "triceps",
+        "core"
+    ],
+    "image_ref": "image3",
+    "explanation": "Pressing one end of a barbell anchored on the floor; diagonal pressing movement."
+},
+{
+    "id": 99,
+    "title": "Landmine Squat to Press",
+    "effects": "Full-body power; builds legs and shoulders",
+    "body_parts": [
+        "quadriceps",
+        "glutes",
+        "shoulders",
+        "core"
+    ],
+    "image_ref": "image0",
+    "explanation": "Squatting with landmine bar then pressing overhead in one motion."
+},
+{
+    "title": "Cable Woodchopper",
+    "effects": "Core rotation; oblique strength; improves athletic movements",
+    "body_parts": [
+        "obliques",
+        "core",
+        "shoulders"
+    ],
+    "image_ref": "image1",
+    "explanation": "Pulling cable diagonally across body; mimics chopping motion."
+},
+{
+    "id": 101,
+    "title": "Swiss Ball Crunch",
+    "effects": "Improves abdominal activation; increases range of motion",
+    "body_parts": [
+        "abs",
+        "core"
+    ],
+    "image_ref": "image2",
+    "explanation": "Performing crunches on stability ball; enhances abdominal contraction."
+},
+{
+    "title": "Swiss Ball Rollout",
+    "effects": "Core stability; strengthens abs and lower back",
+    "body_parts": [
+        "core",
+        "abs",
+        "lower back"
+    ],
+    "image_ref": "image3",
+    "explanation": "Kneeling and rolling a stability ball forward; challenging core control."
+},
+{
+    "id": 103,
+    "title": "Swiss Ball Pike",
+    "effects": "Advanced core exercise; builds shoulder stability",
+    "body_parts": [
+        "abs",
+        "shoulders",
+        "hips"
+    ],
+    "image_ref": "image0",
+    "explanation": "Feet on ball, hips lifted toward ceiling into pike position."
+},
+{
+    "title": "Swiss Ball Hamstring Curl",
+    "effects": "Hamstring and glute isolation; improves stability",
+    "body_parts": [
+        "hamstrings",
+        "glutes",
+        "core"
+    ],
+    "image_ref": "image1",
+    "explanation": "Lying on back with feet on ball, curling ball toward hips with legs."
+},
+{
+    "id": 105,
+    "title": "Barbell Hip Thrust",
+    "effects": "Maximal glute strength; enhances athletic performance",
+    "body_parts": [
+        "glutes",
+        "hamstrings",
+        "lower back"
+    ],
+    "image_ref": "image2",
+    "explanation": "Hip thrust with barbell loaded across hips; heavy glute exercise."
+},
+{
+    "title": "Sissy Squat",
+    "effects": "Isolates quads; improves knee extension strength",
+    "body_parts": [
+        "quadriceps"
+    ],
+    "image_ref": "image3",
+    "explanation": "Leaning back while squatting to emphasize quadriceps activation."
+},
+{
+    "id": 107,
+    "title": "Nordic Hamstring Curl",
+    "effects": "Eccentric hamstring strength; reduces injury risk",
+    "body_parts": [
+        "hamstrings"
+    ],
+    "image_ref": "image0",
+    "explanation": "Partner or anchored variation lowering body forward slowly using hamstrings."
+},
+{
+    "title": "Standing Calf Raise",
+    "effects": "Builds calf muscles; improves ankle strength",
+    "body_parts": [
+        "calves",
+        "ankles"
+    ],
+    "image_ref": "image1",
+    "explanation": "Standing calf raise performed with bodyweight or added weight."
+},
+{
+    "id": 109,
+    "title": "Seated Calf Raise",
+    "effects": "Isolates soleus muscle; builds calf endurance",
+    "body_parts": [
+        "calves"
+    ],
+    "image_ref": "image2",
+    "explanation": "Seated with weight on knees, raising heels upward."
+},
+{
+    "title": "Box Step Overs",
+    "effects": "Improves agility; builds unilateral leg strength",
+    "body_parts": [
+        "quadriceps",
+        "glutes",
+        "hamstrings"
+    ],
+    "image_ref": "image3",
+    "explanation": "Stepping up and over a box, alternating legs; dynamic lower-body exercise."
+},
+{
+"id": 111,
+"title": "Copenhagen Plank",
+"effects": "Strengthens inner thighs and obliques; improves hip stability",
+"body_parts": [
+    "adductors",
+    "obliques",
+    "core"
+],
+"image_ref": "image0",
+"explanation": "Side plank with top leg supported on a bench, engaging inner thighs."
+},
+{
+"title": "Dead Bug",
+"effects": "Enhances core stability; reduces lower back strain",
+"body_parts": [
+    "abs",
+    "core",
+    "lower back"
+],
+"image_ref": "image1",
+"explanation": "Lying on back, moving opposite arm and leg while keeping core tight."
+},
+{
+"id": 113,
+"title": "Hanging Knee Raise",
+"effects": "Strengthens abs and hip flexors; builds grip",
+"body_parts": [
+    "abs",
+    "hip flexors",
+    "grip"
+],
+"image_ref": "image2",
+"explanation": "Hanging from a bar and lifting knees toward chest."
+},
+{
+"title": "Hanging Straight Leg Raise",
+"effects": "Advanced ab exercise; improves hip mobility",
+"body_parts": [
+    "abs",
+    "hip flexors"
+],
+"image_ref": "image3",
+"explanation": "Lifting straight legs up to bar while hanging; high ab activation."
+},
+{
+"id": 115,
+"title": "Toes-to-Bar",
+"effects": "Full core engagement; builds grip and lat strength",
+"body_parts": [
+    "abs",
+    "lats",
+    "hip flexors"
+],
+"image_ref": "image0",
+"explanation": "Swinging legs up to touch bar while hanging; combines core and upper body."
+},
+{
+"title": "L-Sit",
+"effects": "Core isometric hold; improves hip flexor strength",
+"body_parts": [
+    "abs",
+    "hip flexors",
+    "shoulders"
+],
+"image_ref": "image1",
+"explanation": "Holding legs extended straight out while supporting body on bars or floor."
+},
+{
+"id": 117,
+"title": "V-Sit Hold",
+"effects": "Isometric core strength; improves balance",
+"body_parts": [
+    "abs",
+    "hip flexors",
+    "core"
+],
+"image_ref": "image2",
+"explanation": "Balancing on glutes with legs and torso forming a 'V' shape."
+},
+{
+"title": "Superman Hold",
+"effects": "Strengthens lower back and posterior chain",
+"body_parts": [
+    "lower back",
+    "glutes",
+    "shoulders"
+],
+"image_ref": "image3",
+"explanation": "Lying face down, lifting arms and legs off the floor simultaneously."
+},
+{
+"id": 119,
+"title": "Reverse Snow Angels",
+"effects": "Improves shoulder mobility; strengthens back",
+"body_parts": [
+    "shoulders",
+    "traps",
+    "lower back"
+],
+"image_ref": "image0",
+"explanation": "Face down, sweeping arms in wide arcs like snow angels."
+},
+{
+"title": "Bird Dog",
+"effects": "Enhances spinal stability; strengthens core",
+"body_parts": [
+    "core",
+    "lower back",
+    "glutes"
+],
+"image_ref": "image1",
+"explanation": "On all fours, extending opposite arm and leg outward."
+},
+{
+"id": 121,
+"title": "Donkey Kicks",
+"effects": "Isolates glutes; improves hip mobility",
+"body_parts": [
+    "glutes",
+    "hamstrings",
+    "hips"
+],
+"image_ref": "image2",
+"explanation": "On all fours, kicking one leg back and upward."
+},
+{
+"title": "Fire Hydrant",
+"effects": "Targets glute medius; strengthens hip abductors",
+"body_parts": [
+    "glutes",
+    "hips"
+],
+"image_ref": "image3",
+"explanation": "On all fours, lifting knee sideways like a fire hydrant motion."
+},
+{
+"id": 123,
+"title": "Clamshells",
+"effects": "Hip stabilization; strengthens glutes",
+"body_parts": [
+    "glute medius",
+    "hips"
+],
+"image_ref": "image0",
+"explanation": "Lying on side, opening knees apart while keeping feet together."
+},
+{
+"title": "Wall Sit",
+"effects": "Isometric quad and core endurance; mental toughness",
+"body_parts": [
+    "quadriceps",
+    "core"
+],
+"image_ref": "image1",
+"explanation": "Sitting against a wall with thighs parallel to ground, holding position."
+},
+{
+"id": 125,
+"title": "Glute Bridge March",
+"effects": "Glute activation; improves unilateral stability",
+"body_parts": [
+    "glutes",
+    "hamstrings",
+    "core"
+],
+"image_ref": "image2",
+"explanation": "Glute bridge position while marching legs alternately."
+},
+{
+"title": "Bicycle Crunch",
+"effects": "Oblique activation; improves core coordination",
+"body_parts": [
+    "abs",
+    "obliques"
+],
+"image_ref": "image3",
+"explanation": "Alternating elbow to opposite knee while pedaling legs."
+},
+{
+"id": 127,
+"title": "Oblique V-Up",
+"effects": "Targets obliques; improves lateral core strength",
+"body_parts": [
+    "obliques",
+    "abs"
+],
+"image_ref": "image0",
+"explanation": "Side-lying, lifting legs and torso together toward each other."
+},
+{
+"title": "Standing Oblique Crunch",
+"effects": "Functional oblique exercise; builds core endurance",
+"body_parts": [
+    "obliques",
+    "abs"
+],
+"image_ref": "image1",
+"explanation": "Standing, lifting knee to same-side elbow in crunch motion."
+},
+{
+"id": 129,
+"title": "Dragon Flag",
+"effects": "Advanced core strength; improves body control",
+"body_parts": [
+    "abs",
+    "hip flexors",
+    "core"
+],
+"image_ref": "image2",
+"explanation": "Lying back supported, lowering body slowly while keeping straight."
+},
+{
+"title": "Front Lever Hold",
+"effects": "Gymnastics core strength; full-body tension",
+"body_parts": [
+    "core",
+    "lats",
+    "arms"
+],
+"image_ref": "image3",
+"explanation": "Hanging from bar with body parallel to floor; advanced calisthenics skill."
+},
+{
+"id": 131,
+"title": "Back Lever Hold",
+"effects": "Builds shoulder and core strength; gymnastic stability",
+"body_parts": [
+"shoulders",
+"core",
+"lats"
+],
+"image_ref": "image0",
+"explanation": "Hanging from bar with body extended horizontally facing downward."
+},
+{
+"title": "Planche Lean",
+"effects": "Prepares for planche; strengthens shoulders and core",
+"body_parts": [
+"shoulders",
+"triceps",
+"core"
+],
+"image_ref": "image1",
+"explanation": "Leaning forward in push-up position, shifting weight over hands."
+},
+{
+"id": 133,
+"title": "Pseudo Planche Push-Up",
+"effects": "Builds planche strength; chest and triceps endurance",
+"body_parts": [
+"chest",
+"triceps",
+"shoulders",
+"core"
+],
+"image_ref": "image2",
+"explanation": "Push-ups performed with hands placed lower near hips, leaning forward."
+},
+{
+"title": "Tuck Planche Hold",
+"effects": "Advanced core and shoulder strength; balance training",
+"body_parts": [
+"shoulders",
+"core",
+"arms"
+],
+"image_ref": "image3",
+"explanation": "Balancing on hands with knees tucked into chest, body lifted off ground."
+},
+{
+"id": 135,
+"title": "Handstand Hold",
+"effects": "Shoulder and core strength; balance skill",
+"body_parts": [
+"shoulders",
+"core",
+"arms"
+],
+"image_ref": "image0",
+"explanation": "Holding body upside down in handstand against wall or freestanding."
+},
+{
+"title": "Handstand Push-Up",
+"effects": "Overhead pressing strength; advanced shoulder builder",
+"body_parts": [
+"shoulders",
+"triceps",
+"upper chest",
+"core"
+],
+"image_ref": "image1",
+"explanation": "Push-ups performed while inverted in handstand position."
+},
+{
+"id": 137,
+"title": "Wall Walk",
+"effects": "Builds shoulder endurance; core stability",
+"body_parts": [
+"shoulders",
+"chest",
+"core"
+],
+"image_ref": "image2",
+"explanation": "Walking feet up the wall into handstand position; challenging progression."
+},
+{
+"title": "Wall Climb",
+"effects": "Improves climbing strength; engages upper and lower body",
+"body_parts": [
+"arms",
+"shoulders",
+"legs",
+"core"
+],
+"image_ref": "image3",
+"explanation": "Scaling up and down a wall using controlled movements."
+},
+{
+"id": 139,
+"title": "Inverted Row",
+"effects": "Pulling strength; beginner-friendly row",
+"body_parts": [
+"lats",
+"biceps",
+"rear delts"
+],
+"image_ref": "image0",
+"explanation": "Pulling chest up to bar while body remains horizontal under it."
+},
+{
+"title": "Ring Row",
+"effects": "Bodyweight pulling strength; grip activation",
+"body_parts": [
+"lats",
+"biceps",
+"forearms"
+],
+"image_ref": "image1",
+"explanation": "Performing horizontal rows using gymnastics rings."
+},
+{
+"id": 141,
+"title": "Ring Dip",
+"effects": "Chest and triceps strength; balance on unstable surface",
+"body_parts": [
+"chest",
+"triceps",
+"shoulders"
+],
+"image_ref": "image2",
+"explanation": "Dips performed on gymnastics rings; requires stabilization."
+},
+{
+"title": "Muscle-Up",
+"effects": "Explosive pulling and pushing strength; advanced calisthenics move",
+"body_parts": [
+"lats",
+"biceps",
+"chest",
+"triceps",
+"core"
+],
+"image_ref": "image3",
+"explanation": "Pulling above the bar and transitioning into a dip on top."
+},
+{
+"id": 143,
+"title": "Front Lever Row",
+"effects": "Back and core strength; lever progression",
+"body_parts": [
+"lats",
+"core",
+"arms"
+],
+"image_ref": "image0",
+"explanation": "Rowing motion while holding body in a lever position on bar or rings."
+},
+{
+"title": "Skin-the-Cat",
+"effects": "Shoulder mobility; builds control through full range",
+"body_parts": [
+"shoulders",
+"lats",
+"core"
+],
+"image_ref": "image1",
+"explanation": "Hanging on rings or bar, rotating body fully backward through shoulders."
+},
+{
+"id": 145,
+"title": "Iron Cross Hold",
+"effects": "Extreme shoulder and arm strength; gymnastics static hold",
+"body_parts": [
+"shoulders",
+"biceps",
+"chest"
+],
+"image_ref": "image2",
+"explanation": "Holding body with arms extended straight out to sides on rings."
+},
+{
+"title": "Ring Support Hold",
+"effects": "Stabilizes shoulders; strengthens triceps and core",
+"body_parts": [
+"shoulders",
+"triceps",
+"core"
+],
+"image_ref": "image3",
+"explanation": "Holding body above rings with arms locked out; stability exercise."
+},
+{
+"id": 147,
+"title": "Weighted Pull-Up",
+"effects": "Increases pulling strength; hypertrophy for lats and biceps",
+"body_parts": [
+"lats",
+"biceps",
+"forearms"
+],
+"image_ref": "image0",
+"explanation": "Pull-ups performed with added weight using belt or vest."
+},
+{
+"title": "Weighted Dip",
+"effects": "Strengthens chest and triceps under heavy load",
+"body_parts": [
+"chest",
+"triceps",
+"shoulders"
+],
+"image_ref": "image1",
+"explanation": "Dips performed with added weight on belt or vest."
+},
+{
+"id": 149,
+"title": "Weighted Push-Up",
+"effects": "Enhances pressing strength; chest and triceps hypertrophy",
+"body_parts": [
+"chest",
+"triceps",
+"shoulders"
+],
+"image_ref": "image2",
+"explanation": "Push-ups performed with weight plate or vest on back."
+},
+{
+"title": "Weighted Squat Jump",
+"effects": "Explosive power; leg hypertrophy",
+"body_parts": [
+"quadriceps",
+"glutes",
+"hamstrings",
+"calves"
+],
+"image_ref": "image3",
+"explanation": "Jump squats performed with added resistance such as dumbbells or vest."
+},
+{
+"id": 151,
+"title": "Bulgarian Split Squat Jump",
+"effects": "Explosive single-leg power; balance and coordination",
+"body_parts": [
+"quadriceps",
+"glutes",
+"hamstrings"
+],
+"image_ref": "image0",
+"explanation": "Jumping lunge with rear foot elevated on a bench."
+},
+{
+"title": "Depth Jump",
+"effects": "Plyometric power; improves reactive strength",
+"body_parts": [
+"quadriceps",
+"hamstrings",
+"calves",
+"core"
+],
+"image_ref": "image1",
+"explanation": "Stepping off a box and immediately jumping explosively upward."
+},
+{
+"id": 153,
+"title": "Broad Jump",
+"effects": "Horizontal power; leg explosiveness",
+"body_parts": [
+"glutes",
+"hamstrings",
+"quadriceps",
+"calves"
+],
+"image_ref": "image2",
+"explanation": "Jumping forward as far as possible from standing position."
+},
+{
+"title": "Lateral Bound",
+"effects": "Improves lateral agility; strengthens legs",
+"body_parts": [
+"glutes",
+"quadriceps",
+"hamstrings",
+"hips"
+],
+"image_ref": "image3",
+"explanation": "Jumping side to side explosively, landing on one leg each time."
+},
+{
+"id": 155,
+"title": "Skater Jump",
+"effects": "Agility and balance; glute and quad activation",
+"body_parts": [
+"glutes",
+"quads",
+"hamstrings",
+"hips"
+],
+"image_ref": "image0",
+"explanation": "Jumping laterally in a skating motion, crossing trailing leg behind."
+},
+{
+"title": "Vertical Jump Test",
+"effects": "Measures and improves jump height; leg power",
+"body_parts": [
+"glutes",
+"quadriceps",
+"hamstrings",
+"calves"
+],
+"image_ref": "image1",
+"explanation": "Explosively jumping straight up to reach maximum height."
+},
+{
+"id": 157,
+"title": "Burpee Box Jump",
+"effects": "Full-body conditioning; leg explosiveness",
+"body_parts": [
+"legs",
+"chest",
+"core",
+"arms"
+],
+"image_ref": "image2",
+"explanation": "Performing a burpee followed by an explosive jump onto a box."
+},
+{
+"title": "Tuck Jump",
+"effects": "Plyometric conditioning; core and leg strength",
+"body_parts": [
+"quadriceps",
+"hamstrings",
+"abs"
+],
+"image_ref": "image3",
+"explanation": "Jumping upward while tucking knees toward chest."
+},
+{
+"id": 159,
+"title": "Star Jump",
+"effects": "Explosiveness; cardiovascular endurance",
+"body_parts": [
+"legs",
+"core",
+"arms"
+],
+"image_ref": "image0",
+"explanation": "Jumping into star shape with arms and legs spread wide."
+},
+{
+"title": "Squat Jack",
+"effects": "Cardio and lower-body endurance; glute activation",
+"body_parts": [
+"quadriceps",
+"glutes",
+"hamstrings"
+],
+"image_ref": "image1",
+"explanation": "Jumping jack performed in squat position; challenges legs and cardio."
+},
+{
+"id": 161,
+"title": "Jumping Split Squat",
+"effects": "Leg power; dynamic balance",
+"body_parts": [
+"quadriceps",
+"hamstrings",
+"glutes"
+],
+"image_ref": "image2",
+"explanation": "Alternating lunge jumps, switching legs mid-air."
+},
+{
+"title": "Medicine Ball Slam",
+"effects": "Explosiveness; full-body power",
+"body_parts": [
+"shoulders",
+"core",
+"legs"
+],
+"image_ref": "image3",
+"explanation": "Slamming a medicine ball forcefully into the ground."
+},
+{
+"id": 163,
+"title": "Overhead Squat",
+"effects": "Improves mobility; builds stability and strength",
+"body_parts": [
+"shoulders",
+"core",
+"legs"
+],
+"image_ref": "image0",
+"explanation": "Performing a squat while holding barbell or weight overhead."
+},
+{
+"title": "Overhead Lunge",
+"effects": "Core and shoulder stability; unilateral leg strength",
+"body_parts": [
+"shoulders",
+"legs",
+"core"
+],
+"image_ref": "image1",
+"explanation": "Walking lunge performed while holding weight overhead."
+},
+{
+"id": 165,
+"title": "Sandbag Clean",
+"effects": "Functional strength; posterior chain activation",
+"body_parts": [
+"hamstrings",
+"glutes",
+"back",
+"arms"
+],
+"image_ref": "image2",
+"explanation": "Lifting sandbag explosively from floor to shoulder position."
+},
+{
+"title": "Sandbag Carry",
+"effects": "Builds core and grip strength; functional load capacity",
+"body_parts": [
+"core",
+"arms",
+"legs",
+"back"
+],
+"image_ref": "image3",
+"explanation": "Carrying heavy sandbag over distance or time."
+},
+{
+"id": 167,
+"title": "Atlas Stone Lift",
+"effects": "Strongman power; builds posterior chain",
+"body_parts": [
+"back",
+"glutes",
+"hamstrings",
+"arms"
+],
+"image_ref": "image0",
+"explanation": "Lifting heavy round stone from ground to platform or lap."
+},
+{
+"title": "Tire Flip",
+"effects": "Full-body power; functional strength and conditioning",
+"body_parts": [
+"legs",
+"back",
+"arms",
+"core"
+],
+"image_ref": "image1",
+"explanation": "Flipping a heavy tire forward using explosive strength."
+},
+{
+"id": 169,
+"title": "Tire Jump",
+"effects": "Plyometric conditioning; agility and power",
+"body_parts": [
+"quadriceps",
+"glutes",
+"hamstrings"
+],
+"image_ref": "image2",
+"explanation": "Jumping repeatedly in and out of large tire for cardio and agility."
+},
+{
+"title": "Rope Climb",
+"effects": "Upper-body pulling strength; grip endurance",
+"body_parts": [
+"lats",
+"biceps",
+"forearms",
+"core"
+],
+"image_ref": "image3",
+"explanation": "Climbing rope using arms and legs; advanced upper-body exercise."
+},
+{
+"id": 171,
+"title": "Battle Rope Alternating Waves",
+"effects": "Cardio conditioning; shoulder and core endurance",
+"body_parts": [
+"arms",
+"shoulders",
+"core"
+],
+"image_ref": "image0",
+"explanation": "Alternating up-and-down waves with battle ropes; high-intensity upper-body cardio."
+},
+{
+"title": "Battle Rope Slams",
+"effects": "Full-body explosive power; core engagement",
+"body_parts": [
+"arms",
+"shoulders",
+"core",
+"legs"
+],
+"image_ref": "image1",
+"explanation": "Lifting ropes overhead and slamming them down forcefully; dynamic conditioning exercise."
+},
+{
+"id": 173,
+"title": "Farmer’s Carry",
+"effects": "Grip and core strength; total body endurance",
+"body_parts": [
+"forearms",
+"shoulders",
+"core",
+"legs"
+],
+"image_ref": "image2",
+"explanation": "Walking while holding heavy weights in each hand; improves posture and grip."
+},
+{
+"title": "Single-Arm Farmer’s Carry",
+"effects": "Core stabilization; asymmetrical load strengthens obliques",
+"body_parts": [
+"core",
+"forearms",
+"shoulders",
+"legs"
+],
+"image_ref": "image3",
+"explanation": "Walking with weight in one hand; engages lateral core muscles for stability."
+},
+{
+"id": 175,
+"title": "Weighted Step-Up",
+"effects": "Leg power; balance; functional strength",
+"body_parts": [
+"quadriceps",
+"glutes",
+"hamstrings",
+"core"
+],
+"image_ref": "image0",
+"explanation": "Step onto a raised platform while holding weights; develops unilateral leg strength."
+},
+{
+"title": "Box Jump Burpee",
+"effects": "Cardio and power; full-body explosiveness",
+"body_parts": [
+"legs",
+"arms",
+"core",
+"chest"
+],
+"image_ref": "image1",
+"explanation": "Perform a burpee followed by an explosive jump onto a box; combines strength and conditioning."
+},
+{
+"id": 177,
+"title": "Jump Lunge",
+"effects": "Leg power; agility; balance",
+"body_parts": [
+"quadriceps",
+"glutes",
+"hamstrings",
+"calves"
+],
+"image_ref": "image2",
+"explanation": "Alternating lunges with jumps between legs; plyometric lower-body exercise."
+},
+{
+"title": "Broad Jump to Sprint",
+"effects": "Explosive power; improves acceleration",
+"body_parts": [
+"glutes",
+"quadriceps",
+"hamstrings",
+"calves"
+],
+"image_ref": "image3",
+"explanation": "Jump forward explosively, immediately transitioning into sprint; develops speed and power."
+},
+{
+"id": 179,
+"title": "Depth Drop Jump",
+"effects": "Reactive strength; improves vertical jump",
+"body_parts": [
+"quadriceps",
+"hamstrings",
+"glutes",
+"calves"
+],
+"image_ref": "image0",
+"explanation": "Stepping off a box and immediately jumping upon landing; plyometric training."
+},
+{
+"title": "Weighted Pull-Up",
+"effects": "Upper-body strength; back and biceps hypertrophy",
+"body_parts": [
+"lats",
+"biceps",
+"forearms"
+],
+"image_ref": "image1",
+"explanation": "Perform pull-ups with added weight using belt or vest; increases resistance and strength."
+},
+{
+"id": 181,
+"title": "Weighted Dip",
+"effects": "Chest and triceps strength under load",
+"body_parts": [
+"chest",
+"triceps",
+"shoulders"
+],
+"image_ref": "image2",
+"explanation": "Perform dips with added weight; builds upper body pushing strength."
+},
+{
+"title": "Weighted Push-Up",
+"effects": "Enhanced chest, triceps, and shoulder strength",
+"body_parts": [
+"chest",
+"triceps",
+"shoulders",
+"core"
+],
+"image_ref": "image3",
+"explanation": "Push-ups performed with weight plate or weighted vest; increases resistance."
+},
+{
+"id": 183,
+"title": "Incline Dumbbell Press",
+"effects": "Upper chest development; shoulder stabilization",
+"body_parts": [
+"upper chest",
+"triceps",
+"shoulders"
+],
+"image_ref": "image0",
+"explanation": "Pressing dumbbells on incline bench; emphasizes upper chest muscles."
+},
+{
+"title": "Decline Dumbbell Press",
+"effects": "Lower chest emphasis; builds pushing strength",
+"body_parts": [
+"lower chest",
+"triceps",
+"shoulders"
+],
+"image_ref": "image1",
+"explanation": "Pressing dumbbells on decline bench; targets lower chest fibers."
+},
+{
+"id": 185,
+"title": "Incline Dumbbell Fly",
+"effects": "Chest isolation; increases pectoral stretch",
+"body_parts": [
+"chest",
+"shoulders"
+],
+"image_ref": "image2",
+"explanation": "Fly motion on incline bench with dumbbells; isolates upper chest."
+},
+{
+"title": "Cable Face Pull",
+"effects": "Rear delt and upper back development; posture improvement",
+"body_parts": [
+"rear delts",
+"traps",
+"rhomboids",
+"shoulders"
+],
+"image_ref": "image3",
+"explanation": "Pulling cable toward face; strengthens upper back and rear delts."
+},
+{
+"id": 187,
+"title": "Cable Tricep Pushdown",
+"effects": "Triceps isolation; arm definition",
+"body_parts": [
+"triceps"
+],
+"image_ref": "image0",
+"explanation": "Pushing cable downward while keeping elbows close; targets triceps."
+},
+{
+"title": "Cable Bicep Curl",
+"effects": "Bicep hypertrophy; improves arm strength",
+"body_parts": [
+"biceps",
+"forearms"
+],
+"image_ref": "image1",
+"explanation": "Curling cable upward; isolates biceps through full range of motion."
+},
+{
+"id": 189,
+"title": "Seated Row",
+"effects": "Back strength; posture improvement",
+"body_parts": [
+"lats",
+"traps",
+"rhomboids",
+"biceps"
+],
+"image_ref": "image2",
+"explanation": "Pulling cable handle towards torso in seated position; strengthens upper and middle back."
+},
+{
+"title": "Lat Pulldown",
+"effects": "Lat development; upper-body pulling strength",
+"body_parts": [
+"lats",
+"biceps",
+"shoulders"
+],
+"image_ref": "image3",
+"explanation": "Pulling bar down towards chest; isolates latissimus dorsi."
+}
+]

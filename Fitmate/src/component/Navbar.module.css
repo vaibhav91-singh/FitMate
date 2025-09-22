@@ -1,0 +1,176 @@
+/* Navbar container */
+.navbar {
+    background-color: #2c3e50; /* A modern, dark blue-gray */
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.2rem;
+    position: sticky; /* Make it stick to the top */
+    top: 0;
+    z-index: 999; /* Ensure it's above other content */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+}
+
+.navbarContainer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center; /* Vertically align items */
+    height: 80px;
+    z-index: 1;
+    width: 100%;
+    max-width: 1300px;
+    padding: 0 24px; /* Consistent padding */
+}
+
+/* Logo styling */
+.navbarLogo {
+    color: #fff; /* White logo for contrast */
+    justify-self: start;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 2rem;
+    display: flex;
+    align-items: center;
+    font-weight: bold;
+}
+
+/* Menu links container */
+.navMenu {
+    display: flex;
+    list-style: none;
+    align-items: center;
+    text-align: center;
+    gap: 1rem; /* Modern way to add space between items */
+    font-weight: 800; /* here text boldness control*/
+}
+
+.navItem , .AccountItem {
+    height: 80px;
+    display: flex; /* To help center the link */
+    align-items: center;
+}
+
+.navLinks {
+    color: #f2f2f2; /* Slightly off-white */
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    padding: 0 1rem;
+    height: 100%;
+    transition: all 0.3s ease;
+    border-bottom: 3px solid transparent; /* For hover effect */
+}
+
+.navLinks:hover {
+    color: #4CAF50; /* Green highlight on hover */
+    border-bottom: 3px solid #4CAF50;
+}
+
+/* Button link */
+.navButton {
+    background-color: #4CAF50; /* Green background */
+    color: #ffffff; /* White text */
+    padding: 10px 22px; /* green start workout handle here */
+    border-radius: 5px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    border: none; /* Remove border from link */
+    margin-left: 1rem; /* Space from other links */
+}
+
+.navButton:hover {
+    background-color: #45a049; /* Darker green on hover */
+    color: #ffffff;
+    border-bottom: 3px solid transparent; /* Override link hover */
+}
+
+/* Hamburger Menu Icon */
+.menuIcon {
+    display: none; /* Hidden on desktop */
+    color: #fff;
+    font-size: 1.8rem;
+    cursor: pointer;
+}
+
+/* --- Responsive Styles --- */
+@media screen and (max-width: 960px) {
+    .navMenu {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        height: calc(100vh - 80px); /* Full height minus navbar */
+        position: absolute;
+        top: 80px;
+        left: -100%; /* Start off-screen */
+        opacity: 1;
+        transition: all 0.5s ease;
+        background: #2c3e50; /* Same as navbar */
+        gap: 0; /* Reset gap for vertical layout */
+    }
+
+    .navMenu.active {
+        left: 0; /* Slide in */
+        opacity: 1;
+        transition: all 0.5s ease;
+        z-index: 1;
+    }
+
+    .navItem {
+        width: 100%;
+        height: auto; /* Auto height for items */
+    }
+
+    .navLinks {
+        text-align: center;
+        padding: 2rem;
+        width: 100%;
+        display: table;
+        border-bottom: none; /* Remove bottom border for mobile */
+    }
+
+    .navLinks:hover {
+        color: #4CAF50;
+        transform: scale(1.1);
+        border-bottom: none;
+    }
+
+    .navbarLogo {
+        position: absolute;
+        top: 0;
+        left: 0;
+        transform: translate(25%, 50%);
+    }
+
+    .menuIcon {
+        display: block; /* Show hamburger icon */
+        position: absolute;
+        top: 0;
+        right: 0;
+        transform: translate(-100%, 60%);
+    }
+
+    .navButton {
+        display: block;
+        text-align: center;
+        padding: 1.5rem;
+        margin: 1.5rem auto;
+        border-radius: 5px;
+        width: 80%;
+        background: #4CAF50;
+        color: #fff;
+    }
+
+    .navButton:hover {
+        background: #fff;
+        color: #4CAF50;
+    }
+}
+
+/* Google font for foitmate */
+/* .suse-mono-<uniquifier> {
+  font-family: "SUSE Mono", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+} */
